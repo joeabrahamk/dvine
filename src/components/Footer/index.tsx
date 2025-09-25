@@ -5,7 +5,6 @@ import {
   FaInstagram,
   FaMapMarkerAlt,
   FaEnvelope,
-  FaHeart,
   FaCalendarAlt,
 } from "react-icons/fa";
 import { Link } from "react-router-dom";
@@ -64,7 +63,10 @@ export default function Footer({
         >
           {/* Event Info */}
           <div className={styles.section}>
-            <h3 className={styles.title}>D'VINE</h3>
+            <h3 className={styles.title}>
+              <span className={styles.titleD}>D</span>
+              <span className={styles.titleVine}>'VINE</span>
+            </h3>
             <p className={styles.description}>
               An 18-hour UI/UX design hackathon by IEDC BOOTCAMP CEC and IEEE SB
               CEC.
@@ -130,8 +132,22 @@ export default function Footer({
           <div className={styles.section}>
             <h4 className={styles.sectionTitle}>Organized By</h4>
             <div className={styles.orgList}>
-              <span className={styles.org}>IEDC BOOTCAMP CEC</span>
-              <span className={styles.org}>IEEE SB CEC</span>
+              <a
+                href="https://www.iedcbootcampcec.org/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className={styles.org}
+              >
+                IEDC BOOTCAMP CEC
+              </a>
+              <a
+                href="https://cecieee.org/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className={styles.org}
+              >
+                IEEE SB CEC
+              </a>
             </div>
           </div>
 
@@ -165,13 +181,6 @@ export default function Footer({
         <div className={styles.bottom}>
           <div className={styles.copyright}>
             <p>&copy; 2025 D'VINE. All rights reserved.</p>
-            <p className={styles.madeWith}>
-              Made wid{" "}
-              <span className={styles.heart}>
-                <FaHeart color="red" />
-              </span>{" "}
-              by kichu
-            </p>
           </div>
         </div>
       </div>

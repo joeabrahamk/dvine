@@ -45,9 +45,7 @@
   backdrop-filter: var(--general-blur);
 }
 
-.card:hover {
-  transform: translateY(-5px);
-}
+
 
 .icon {
   color: var(--accent-rose);

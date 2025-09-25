@@ -79,11 +79,11 @@
   border: none;
   padding: 1rem 2.5rem;
   cursor: pointer;
-  position: relative;
+  position:static;
   letter-spacing: 0.1em;
-  box-shadow: 0 0 8px rgba(225, 29, 72, 0.3), 6px 6px 0 var(--bg-secondary);
-  transition: transform 0.2s, box-shadow 0.2s;
-  transform: translateY(0);
+  box-shadow: 0 0 8px rgba(225, 29, 71, 0.577), 6px 6px 0 var(--bg-secondary);
+  transition: transform 0.3s ease, box-shadow 0.2s;
+  transform: translateX(0) translateY(0);
   text-transform: uppercase;
 }
 
@@ -164,12 +164,12 @@
 }
 
 .registerBtn:hover {
-  transform: translateY(-2px);
+  transform: translateX(4px) translateY(4px) !important;
+  box-shadow: 0 0 12px rgba(225, 29, 72, 0.4), 2px 5px 0 var(--bg-secondary) !important;
+  transition: all 0.3s ease !important;
 }
 
-.registerBtn:hover::before {
-  opacity: 0.5;
-}
+
 
 .registerBtn:active {
   transform: translateY(2px);

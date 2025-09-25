@@ -58,6 +58,9 @@
   position: relative;
   overflow: hidden;
   backdrop-filter: var(--general-blur);
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
 }
 
 .organizerCard::before {

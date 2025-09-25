@@ -22,6 +22,14 @@ const faqs: QA[] = [
     q: 'Is there a selection limit?',
     a: 'Yes. We cap the event at 40 participants to ensure a focused, collaborative experience.',
   },
+  {
+    q: 'What tools can I use?',
+    a: 'You can use any design software you are comfortable with — Figma, Adobe XD, Sketch, Canva, etc.',
+  },
+  {
+    q: 'Do I need to code?',
+    a: 'No. This is a pure UI/UX design hackathon. Focus is on creativity, design thinking, and usability.',
+  },
 ];
 
 export default function FAQSection() {

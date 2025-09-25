@@ -39,7 +39,7 @@
 
 .text {
   font-family: var(--font-body);
-  font-size: 1.4rem;
+  font-size: 2rem;
   line-height: 1.7;
   max-width: 60ch;
   opacity: 0.92;
@@ -84,31 +84,93 @@
 
 /* Facts / Pills */
 .facts {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--spacing-md);
-  justify-content: center;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--spacing-lg);
   margin: 0 auto;
+  max-width: 1000px;
+  list-style: none;
+  padding: 0;
+  margin-top: var(--spacing-xl);
 }
 
 .pill {
-  display: inline-flex;
+  display: flex;
   align-items: center;
-  gap: 0.5rem;
-  padding: 0.8rem 1.2rem;
+  justify-content: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-md) var(--spacing-lg);
   border: 1px solid var(--accent-rose);
   color: var(--text-primary);
-  font-size: 1.1rem;
-  letter-spacing: 0.02em;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-size: 1rem;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  font-family: var(--font-body);
+  text-align: center;
+  min-height: 60px;
+  
+  /* Minimal design matching overall system */
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: var(--general-blur);
+  border-radius: 8px;
+  box-shadow: 0 0 6px rgba(225, 29, 72, 0.3), 3px 3px 0 var(--bg-secondary);
+  
+  transition: all 0.3s ease;
+  position: relative;
 }
 
-.pill span {
-  filter: drop-shadow(0 0 6px rgba(225, 29, 72, 0.35));
+.pill:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 8px rgba(225, 29, 72, 0.4), 5px 5px 0 var(--bg-secondary);
+}
+
+.pill:hover .pillIcon {
+  color: var(--accent-rose);
+  transform: scale(1.1);
 }
 
 .pillIcon {
-  color: var(--accent-rose);
+  color: rgba(225, 29, 72, 0.8);
   font-size: 1.2rem;
-  filter: drop-shadow(0 0 4px rgba(225, 29, 72, 0.25));
+  flex-shrink: 0;
+  transition: all 0.3s ease;
+  opacity: 0.9;
+}
+
+@media (max-width: 900px) {
+  .facts {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-md);
+    max-width: 600px;
+  }
+}
+
+@media (max-width: 768px) {
+  .pill {
+    font-size: 0.95rem;
+    padding: var(--spacing-sm) var(--spacing-md);
+    min-height: 55px;
+  }
+  
+  .pillIcon {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .facts {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-sm);
+    max-width: 350px;
+  }
+  
+  .pill {
+    padding: var(--spacing-sm) var(--spacing-md);
+    min-height: 50px;
+    font-size: 0.9rem;
+  }
+  
+  .pillIcon {
+    font-size: 1rem;
+  }
 }

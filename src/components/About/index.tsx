@@ -1,7 +1,7 @@
 import { useEffect, useRef } from "react";
 import styles from "./About.module.css";
 import gsap from "gsap";
-import { FaClock, FaUserFriends, FaTicketAlt } from "react-icons/fa";
+import { FaCalendarAlt, FaClock, FaUsers, FaTicketAlt } from "react-icons/fa";
 
 export function AboutSection() {
   const sectionRef = useRef<HTMLElement>(null);
@@ -71,14 +71,15 @@ export function AboutSection() {
 
         <ul className={styles.facts} aria-label="Event facts">
           <li className={styles.pill}>
-            <FaClock aria-hidden className={styles.pillIcon} /> 18–19 October
+            <FaCalendarAlt aria-hidden className={styles.pillIcon} /> 18–19
+            October
           </li>
           <li className={styles.pill}>
             <FaClock aria-hidden className={styles.pillIcon} /> 18‑hour sprint
           </li>
           <li className={styles.pill}>
-            <FaUserFriends aria-hidden className={styles.pillIcon} /> Solo or
-            team of 2
+            <FaUsers aria-hidden className={styles.pillIcon} /> Solo or team of
+            2
           </li>
           <li className={styles.pill}>
             <FaTicketAlt aria-hidden className={styles.pillIcon} /> Limited to

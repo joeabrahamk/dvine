@@ -7,43 +7,58 @@ const Organizers = () => {
         <h2 className={styles.heading}>
           <span className={styles.highlight}>ORGANIZERS</span>
         </h2>
-        
+
         <div className={styles.organizersGrid}>
-          <div className={styles.organizerCard}>
+          <a
+            href="https://www.iedcbootcampcec.org/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className={styles.organizerCard}
+          >
             <div className={styles.logoContainer}>
-              <img 
-                src="/logos/iedc_logo.svg" 
-                alt="IEDC Logo" 
+              <img
+                src="/logos/iedc_logo.svg"
+                alt="IEDC Logo"
                 className={styles.logo}
               />
             </div>
             <div className={styles.organizerInfo}>
               <h3 className={styles.organizerName}>IEDC BOOTCAMP CEC</h3>
-              <p className={styles.organizerSubtitle}>Innovation & Entrepreneurship Development Centre</p>
+              <p className={styles.organizerSubtitle}>
+                Innovation & Entrepreneurship Development Centre
+              </p>
               <p className={styles.organizerDescription}>
-                Fostering innovation and entrepreneurial spirit among students, 
-                providing a platform for creative minds to turn ideas into reality.
+                Fostering innovation and entrepreneurial spirit among students,
+                providing a platform for creative minds to turn ideas into
+                reality.
               </p>
             </div>
-          </div>
+          </a>
 
-          <div className={styles.organizerCard}>
+          <a
+            href="https://cecieee.org/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className={styles.organizerCard}
+          >
             <div className={styles.logoContainer}>
-              <img 
-                src="/logos/ieee_sb_logo.svg" 
-                alt="IEEE SB Logo" 
+              <img
+                src="/logos/ieee_sb_logo.svg"
+                alt="IEEE SB Logo"
                 className={styles.logo}
               />
             </div>
             <div className={styles.organizerInfo}>
               <h3 className={styles.organizerName}>IEEE SB CEC</h3>
-              <p className={styles.organizerSubtitle}>Institute of Electrical and Electronics Engineers Student Branch</p>
+              <p className={styles.organizerSubtitle}>
+                Institute of Electrical and Electronics Engineers Student Branch
+              </p>
               <p className={styles.organizerDescription}>
-                Advancing technology for humanity through technical excellence, 
+                Advancing technology for humanity through technical excellence,
                 professional development, and innovative solutions.
               </p>
             </div>
-          </div>
+          </a>
         </div>
       </div>
     </section>
