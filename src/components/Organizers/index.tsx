@@ -51,7 +51,7 @@ const Organizers = () => {
             <div className={styles.organizerInfo}>
               <h3 className={styles.organizerName}>IEEE SB CEC</h3>
               <p className={styles.organizerSubtitle}>
-                Institute of Electrical and Electronics Engineers Student Branch
+                IEEE Student Branch College Of Engineering Chengannur
               </p>
               <p className={styles.organizerDescription}>
                 Advancing technology for humanity through technical excellence,
