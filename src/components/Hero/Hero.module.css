@@ -5,7 +5,9 @@
   justify-content: center;
   align-items: center;
   padding: var(--spacing-lg);
-  padding-top: calc(var(--spacing-lg) + var(--header-height)); /* Extra padding for header */
+  padding-top: calc(
+    var(--spacing-lg) + var(--header-height)
+  ); /* Extra padding for header */
   position: relative;
   overflow: hidden;
   /* background: var(--bg-primary); */
@@ -36,7 +38,7 @@
   font-family: var(--font-heading);
   font-size: 7rem;
   font-weight: 400;
-  margin-bottom: var(--spacing-md);
+  /* margin-bottom: var(--spacing-md); */
   letter-spacing: 0.05em;
   line-height: 1.1;
   display: flex;
@@ -79,7 +81,7 @@
   border: none;
   padding: 1rem 2.5rem;
   cursor: pointer;
-  position:static;
+  position: static;
   letter-spacing: 0.1em;
   box-shadow: 0 0 8px rgba(225, 29, 71, 0.577), 6px 6px 0 var(--bg-secondary);
   transition: transform 0.3s ease, box-shadow 0.2s;
@@ -142,13 +144,13 @@
   font-weight: 700;
   color: var(--text-primary);
   text-shadow: 0 0 6px rgba(255, 255, 255, 0.25);
-  line-height: 1.1;
+  line-height: 0.8;
 }
 
 .timeLabel {
-  font-size: clamp(0.55rem, 2vw, 0.75rem);
+  font-size: clamp(0.55rem, 2vw, 1.25rem);
   text-transform: uppercase;
-  margin-top: 0.35rem;
+  margin-top: 0.05rem;
   color: var(--text-primary);
   opacity: 0.85;
   font-weight: 500;
@@ -168,8 +170,6 @@
   box-shadow: 0 0 12px rgba(225, 29, 72, 0.4), 2px 5px 0 var(--bg-secondary) !important;
   transition: all 0.3s ease !important;
 }
-
-
 
 .registerBtn:active {
   transform: translateY(2px);

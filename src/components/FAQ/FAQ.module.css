@@ -7,6 +7,9 @@
   margin: 0 auto;
   margin-bottom: var(--spacing-xl);
 }
+.question:focus {
+  outline: none;
+}
 
 .inner {
   width: 100%;
@@ -21,7 +24,8 @@
   text-align: center;
   position: relative;
   color: var(--text-primary);
-  text-shadow: 0 0 8px rgba(255, 255, 255, 0.3), 3px 3px 0px var(--bg-secondary), 6px 6px 0px var(--bg-primary);
+  text-shadow: 0 0 8px rgba(255, 255, 255, 0.3), 3px 3px 0px var(--bg-secondary),
+    6px 6px 0px var(--bg-primary);
 }
 
 .list {
@@ -87,7 +91,6 @@
   box-shadow: 0 0 4px rgba(225, 29, 72, 0.2);
 }
 
-
 .answer {
   overflow: hidden;
   max-height: 0px;
@@ -98,7 +101,7 @@
 }
 
 .answer::before {
-  content: '';
+  content: "";
   position: absolute;
   top: 0;
   left: var(--spacing-lg);
@@ -133,15 +136,15 @@
   margin: 0;
 }
 
-
 @media (max-width: 900px) {
   .section {
     padding: var(--spacing-lg) var(--spacing-md);
   }
-  
+
   .heading {
     margin-bottom: var(--spacing-lg);
-    text-shadow: 0 0 6px rgba(255, 255, 255, 0.3), 2px 2px 0px var(--bg-secondary), 4px 4px 0px var(--bg-primary);
+    text-shadow: 0 0 6px rgba(255, 255, 255, 0.3),
+      2px 2px 0px var(--bg-secondary), 4px 4px 0px var(--bg-primary);
   }
 }
 
